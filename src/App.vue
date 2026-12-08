@@ -1,7 +1,16 @@
+<!-- src/App.vue -->
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import { ref } from 'vue'
+import TopBar from './components/TopBar.vue'
+import Scroller from './components/Scroller.vue'
+import { categorias } from './data/objectives.js'
+
+const modo = ref('2026')
 </script>
 
 <template>
-  <HelloWorld />
+  <div class="app" :class="`modo-${modo}`">
+    <TopBar :modo="modo" @update:modo="modo = $event" />
+    <Scroller :categorias="categorias" :modo="modo" />
+  </div>
 </template>
