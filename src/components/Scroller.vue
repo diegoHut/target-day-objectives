@@ -1,6 +1,6 @@
 <!-- src/components/Scroller.vue -->
 <script setup>
-import { onMounted, onBeforeUnmount, ref } from 'vue'
+import { computed, onMounted, onBeforeUnmount, ref } from 'vue'
 import PanelHero from './PanelHero.vue'
 import PanelChapter from './PanelChapter.vue'
 import PanelAction from './PanelAction.vue'
@@ -10,6 +10,17 @@ const props = defineProps({
   modo: { type: String, required: true },
 })
 
+const tituloHero = computed(() =>
+  props.modo === '2026'
+    ? 'Resultados <span class="accent">2026</span>'
+    : 'Objetivos <span class="accent">2027</span>'
+)
+
+const subtituloHero = computed(() =>
+  props.modo === '2026'
+    ? 'Desliza para recorrer los resultados del año.'
+    : 'Desliza para recorrer los objetivos del año.'
+)
 const scroller = ref(null)
 let observer = null
 
@@ -30,9 +41,9 @@ onBeforeUnmount(() => observer?.disconnect())
   <div class="scroller" ref="scroller">
     <PanelHero
       eyebrow="Cierre de año"
-      titulo='Resultados <span class="accent">2026</span>'
-      subtitulo="Desliza para recorrer los objetivos del año."
-      hint="Desliza"
+      :titulo=tituloHero
+      :subtitulo=subtituloHero
+      hint="Ver más"
     />
 
     <template v-for="cat in categorias" :key="cat.id">
@@ -66,6 +77,8 @@ onBeforeUnmount(() => observer?.disconnect())
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  text-align: center;
   padding: 32px 22px;
   opacity: 0;
   transform: translateY(24px);

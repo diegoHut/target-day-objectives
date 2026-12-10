@@ -1,12 +1,15 @@
 <!-- src/components/TopBar.vue -->
 <script setup>
+import logoUrl from '../assets/hutchinson-logo.png'
+
 defineProps({ modo: { type: String, required: true } })
 const emit = defineEmits(['update:modo'])
 </script>
 
 <template>
   <header class="topbar">
-    <span class="brand">Cierre de año</span>
+    <img :src="logoUrl" alt="Logo" class="brand-logo" />
+    <!-- <span class="brand">Cierre de año</span> -->
     <div class="toggle" role="tablist" aria-label="Cambiar año">
       <button
         role="tab"
@@ -39,6 +42,7 @@ const emit = defineEmits(['update:modo'])
   border-bottom: 1px solid #1e293b;
 }
 .brand { font-weight: 600; font-size: 13px; letter-spacing: 0.02em; }
+.brand-logo { height: 28px; width: auto; display: block; }
 .toggle {
   display: inline-flex;
   background: #1e293b;

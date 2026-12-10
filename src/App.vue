@@ -5,7 +5,7 @@ import TopBar from './components/TopBar.vue'
 import Scroller from './components/Scroller.vue'
 import { categorias } from './data/objectives.js'
 
-const modo = ref('2026')
+const modo = ref('2027')
 </script>
 
 <template>

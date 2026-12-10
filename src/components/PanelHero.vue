@@ -19,12 +19,12 @@ defineProps({
 
 <style scoped>
 .hero { gap: 14px; }
-.hero h1 { font-size: 46px; line-height: 1.05; letter-spacing: -0.02em; }
+.hero h1 { font-size: 50px; line-height: 1.05; letter-spacing: -0.02em; }
 .hero .accent { color: var(--accent); }
 .hero .sub { color: #94a3b8; font-size: 15px; max-width: 26ch; }
 .hint {
   margin-top: 28px;
-  font-size: 13px;
+  font-size: 25px;
   color: #94a3b8;
   animation: bounce 1.8s infinite;
 }
