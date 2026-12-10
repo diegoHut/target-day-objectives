@@ -79,64 +79,72 @@ export const categorias = [
     id: 'seguridad',
     nombre: 'Seguridad',
     icono: 'shield',
-    metricaImpacto: { valor: '', etiqueta: '' },
+    metricaImpacto: { valor: '0', etiqueta: 'Accidentes con días perdidos' },
     acciones: [
       {
         id: 'seg-situaciones-riesgo',
         titulo: 'Número de situaciones de riesgo por persona',
-        descripcion: 'Reporte de situaciones de riesgo del personal operativo en sitio.',
-        medida: 'Núm',
+        descripcion: 'Verificar infraestructura de eRisk para reportes de DS asociados a comportamiento. Enviar un reporte mensual del indicador y el manual de cómo levantar una DS',
+        medida: 'DS',
         objetivo2026: '4',
-        resultado2026: '',
+        resultado2026: '4.1',
         objetivo2027: '5',
         estado: '',
         comparativa: '',
         grafica: null,
-        scale: null
+        scale: 5
       },
       {
         id: 'seg-trir',
         titulo: 'TRIR',
-        descripcion: 'Total Recordable Incident Rate del personal.',
-        medida: 'Núm',
+        descripcion: 'Implementeación del procedimiento de LOTOTO al 100%',
+        medida: ' ',
         objetivo2026: '0',
-        resultado2026: '',
+        resultado2026: '0.17',
         objetivo2027: '0',
         estado: '',
         comparativa: '',
         grafica: null,
-        scale: null
+        scale: 0.1
       },
       {
         id: 'seg-auditoria-safering',
         titulo: 'Auditoría SAFERING',
-        descripcion: 'Cumplimiento en auditoría de seguridad SAFERING.',
-        medida: '%',
-        objetivo2026: '≥ 84',
-        resultado2026: '92',
-        objetivo2027: '≥ 93',
+        descripcion: 'Implementar el proceso de SAFE START para mejorar la cultura de seguridad',
+        medida: '',
+        objetivo2026: '≥ 84%',
+        resultado2026: '92%',
+        objetivo2027: '≥ 93%',
         estado: '',
         comparativa: '',
         grafica: null,
-        scale: null
+        scale: 95
       },
       {
         id: 'seg-sistemas-gestion',
         titulo: 'Unificar los sistemas de Gestión (140001, 500001, 450001)',
-        descripcion: 'Integración de los sistemas de gestión en un solo marco.',
-        medida: 'OK / NOK',
-        objetivo2026: 'OK',
+        descripcion: 'Integrar en las cláusiñas 4, 5, 7, 9, y 10 la información general del sistema MASSEn y en las cláusulas restantes considerar la información referente a cada estándar ISO',
+        medida: '',
+        objetivo2026: '',
         resultado2026: '',
         objetivo2027: 'OK',
         estado: '',
         comparativa: '',
         grafica: null,
         scale: null
-      },
+      }
+    ],
+  },
+  {
+    id: 'ergonomia',
+    nombre: 'Ergonomía',
+    icono: 'wrench',
+    metricaImpacto: { valor: '60%', etiqueta: 'Evaluación en la planta' },
+    acciones: [
       {
         id: 'seg-evaluacion-ergonomica',
         titulo: 'Evaluación ergonómica de estaciones de trabajo',
-        descripcion: 'Realizar la evaluación ergonómica de las estaciones de trabajo.',
+        descripcion: 'Generar un programa de evaluaciones ergonómicas que incluya todas las estaciones de trabajo. Presentación de avances en las reuniones mensuales.',
         medida: '%',
         objetivo2026: 'N/A',
         resultado2026: '',
@@ -146,8 +154,8 @@ export const categorias = [
         grafica: null,
         scale: null
       },
-    ],
-  },
+    ]
+  }
   {
     id: 'mantenimiento',
     nombre: 'Mantenimiento',
