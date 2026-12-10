@@ -44,7 +44,7 @@ const comparativaBadge = computed(() =>
 
 // Serie para la gráfica. Solo si ambos años tienen número parseable.
 const serieGrafica = computed(() => {
-  const v2026 = parseNumero(props.accion.resultado2026 || props.accion.objetivo2026)
+  const v2026 = parseNumero(props.accion.objetivo2026)
   const v2027 = parseNumero(props.accion.objetivo2027)
   if (v2026 === null || v2027 === null) return null
 
