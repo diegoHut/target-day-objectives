@@ -1,4 +1,3 @@
-<!-- src/components/CategoryIcon.vue -->
 <script setup>
 defineProps({
   name: { type: String, required: true },
@@ -30,10 +29,9 @@ defineProps({
       <path d="M9 12l2 2 4-4" />
     </g>
 
-    <!-- Mantenimiento: llave -->
+    <!-- Mantenimiento: llave inglesa -->
     <g v-else-if="name === 'wrench'">
-      <path d="M14.5 4.5a4 4 0 105.5 5.5L10 20l-3 1 1-3L18.5 6.5" />
-      <path d="M6 18l-2 2" />
+      <path d="M15.5 3.5a4.5 4.5 0 00-4.1 6.4L4 17.3V21h3.7l7.4-7.4a4.5 4.5 0 006.4-4.1l-2.7 2.7-2.3-2.3 2.7-2.7a4.5 4.5 0 00-3.7-2.7z" />
     </g>
 
     <!-- Digitalización: grid -->
@@ -42,6 +40,16 @@ defineProps({
       <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
       <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
       <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
+    </g>
+
+    <!-- Ergonomía: persona con postura -->
+    <g v-else-if="name === 'ergonomia'">
+      <circle cx="12" cy="4.5" r="1.8" />
+      <path d="M12 7v5" />
+      <path d="M12 9l-4 2" />
+      <path d="M12 9l4 2" />
+      <path d="M12 12l-3 6" />
+      <path d="M12 12l3 6" />
     </g>
   </svg>
 </template>

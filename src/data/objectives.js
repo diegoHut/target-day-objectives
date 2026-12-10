@@ -138,7 +138,7 @@ export const categorias = [
   {
     id: 'ergonomia',
     nombre: 'Ergonomía',
-    icono: 'wrench',
+    icono: 'ergonomia',
     metricaImpacto: { valor: '60%', etiqueta: 'Evaluación en la planta' },
     acciones: [
       {
