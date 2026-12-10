@@ -145,17 +145,17 @@ export const categorias = [
         id: 'seg-evaluacion-ergonomica',
         titulo: 'Evaluación ergonómica de estaciones de trabajo',
         descripcion: 'Generar un programa de evaluaciones ergonómicas que incluya todas las estaciones de trabajo. Presentación de avances en las reuniones mensuales.',
-        medida: '%',
-        objetivo2026: 'N/A',
+        medida: '',
+        objetivo2026: '0%',
         resultado2026: '',
         objetivo2027: '60%',
         estado: '',
         comparativa: '',
         grafica: null,
         scale: null
-      },
+      }
     ]
-  }
+  },
   {
     id: 'mantenimiento',
     nombre: 'Mantenimiento',
